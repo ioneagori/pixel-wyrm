@@ -6,7 +6,7 @@
 
 ## Download / 다운로드
 
-**[Windows 설치 파일 v0.7.1 다운로드](https://github.com/ioneagori/pixel-wyrm/releases/download/v0.7.1/PixelWyrm-Setup-v0.7.1.exe)**
+**[Windows 설치 파일 v0.7.1 다운로드](https://github.com/ioneagori/pixel-wyrm/raw/refs/heads/main/downloads/PixelWyrm-Setup-v0.7.1.exe)**
 
 [전체 배포본](https://github.com/ioneagori/pixel-wyrm/releases) · [사용 안내](GUIDE.ko.md) · [무료 사용 조건](LICENSE.txt) · [개인정보 안내](PRIVACY.md)
 
