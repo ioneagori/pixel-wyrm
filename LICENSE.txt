@@ -1,0 +1,32 @@
+PIXEL WYRM — FREE USE AND REDISTRIBUTION NOTICE
+Version 1, 2026
+
+Copyright (c) 2026 ioneagori.
+
+Everyone may download, install and use official Pixel Wyrm binary releases free
+of charge, for personal, educational and business use. No payment, registration,
+subscription or activation key is required.
+
+You may share complete, unmodified official release files free of charge,
+provided you retain this notice and identify the official release page.
+You may not sell access to the software, bundle it with advertising installers,
+or represent a modified build as an official release.
+
+This permission covers official distributed program files and their bundled
+artwork and synthesized audio as included in those files. It does not grant
+rights to unrelated third-party reference materials, trademarks, or third-party
+software. Source code is not included in this public distribution, and no
+open-source license or right to modify is granted by this notice.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY TO THE EXTENT PERMITTED BY
+APPLICABLE LAW. You may stop using it and uninstall it at any time.
+
+Official releases: https://github.com/ioneagori/pixel-wyrm/releases
+
+한국어 요약
+누구나 개인·교육·업무 목적으로 공식 배포본을 무료로 설치하고 사용할 수 있습니다.
+결제·회원가입·구독·인증키는 필요하지 않습니다.
+공식 설치 파일과 이 안내를 변경하지 않고 함께 무료로 공유할 수 있습니다.
+유료 판매, 광고 설치 프로그램과의 결합, 수정본을 공식 배포본으로 표시하는 것은
+허용하지 않습니다. 이 안내는 공개 소스 라이선스가 아닙니다.
+프로그램은 현 상태로 제공되며 관련 법률이 허용하는 범위에서 보증하지 않습니다.
