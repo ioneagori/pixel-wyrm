@@ -6,6 +6,7 @@ Pixel Wyrm runs locally on your Windows computer.
 - That captured screen may include open windows. It is not saved to a file or uploaded.
 - DEMO uses a generated sample desktop instead.
 - The game has no analytics, accounts, ads, network requests or automatic update service.
+- Preferences (color, difficulty, monitor, volume and sound) are saved in the current Windows user registry under Software/PixelWyrm/Preferences. They stay local and survive updates and uninstall.
 - Installation writes the program, shortcuts, instructions and a per-user uninstall entry.
 - Other applications keep running behind the game. On exit, your current desktop is visible again.
 - Uninstall through Windows Settings or Uninstall.exe after closing the game.

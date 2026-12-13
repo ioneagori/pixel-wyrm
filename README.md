@@ -6,7 +6,7 @@
 
 ## Download / 다운로드
 
-**[Windows 설치 파일 v0.7.1 다운로드](https://github.com/ioneagori/pixel-wyrm/raw/refs/heads/main/downloads/PixelWyrm-Setup-v0.7.1.exe)**
+**[Windows 설치 파일 v0.8 다운로드](https://github.com/ioneagori/pixel-wyrm/raw/refs/heads/main/downloads/PixelWyrm-Setup-v0.8.exe)**
 
 [전체 배포본](https://github.com/ioneagori/pixel-wyrm/releases) · [사용 안내](GUIDE.ko.md) · [무료 사용 조건](LICENSE.txt) · [개인정보 안내](PRIVACY.md)
 
@@ -14,7 +14,18 @@
 
 ## 설치
 
-Windows 10/11 PC에서 설치 파일을 실행하고 **INSTALL >**를 누르세요. 기존 버전이 있으면 게임을 종료하고 **UPDATE >**를 누릅니다. 설치 후 **PLAY >** 또는 바로가기로 실행합니다.
+Windows 10/11 PC에서 설치 파일을 실행하고 **INSTALL >**를 누르세요. 기존 버전이 있으면 게임을 종료하고 **UPDATE >**를 누릅니다. 설치 후 **OPEN >** 또는 바탕화면의 **Pixel Wyrm**으로 실행합니다.
+
+### 처음 한 번만 설정
+
+1. 첫 실행에서 색상·난이도·모니터·음량을 선택하고 **SAVE + PLAY**를 누릅니다.
+2. 다음부터 게임 아이콘을 누르면 **설정 창 없이 경고창과 게임이 바로 시작**됩니다.
+3. 변경하려면 바탕화면·시작 메뉴의 **Pixel Wyrm Settings**를 열고 **SAVE >**를 누르세요.
+4. 작업표시줄에는 **게임 실행용 Pixel Wyrm**을 고정하면 됩니다. 업데이트 후에도 저장한 설정은 유지됩니다.
+
+설정 창에는 **YOU CAN CHANGE SETTINGS LATER.**라는 작은 안내가 표시됩니다.
+
+![첫 실행 설정](setup.png)
 
 .NET Framework를 사용하는 Windows용 프로그램입니다. 이 배포에는 macOS·Linux·모바일 버전이 없습니다. 설치 파일에는 디지털 서명이 없어 Windows에서 게시자 경고가 표시될 수 있습니다. 보안 기능을 끄지 마세요. 차단된다면 취소하고 Issues에 오류 메시지를 알려주세요.
 
@@ -45,4 +56,4 @@ RGB 테마와 7단계 색조 변화, 난이도 3단계, 속도와 방향을 바�
 
 버그는 [Issues](https://github.com/ioneagori/pixel-wyrm/issues)에 Windows 버전과 오류 메시지를 남겨주세요. 개인 정보가 보이는 바탕화면 캡처는 첨부하지 마세요.
 
-v0.7.1의 게임 기능은 183개 자동 검사를 통과했고 설치 파일의 내장 게임을 SHA-256으로 대조했습니다. 다른 사용자 PC의 실제 설치·업데이트·제거는 아직 검증하지 않았습니다.
+v0.8은 첫 실행 설정, 사용자별 설정 저장, 바로 게임 실행, 별도 Settings 바로가기를 추가했습니다. 게임 기능은 201개 자동 검사를 통과했고 설치 파일의 내장 게임을 SHA-256으로 대조했습니다. 다른 사용자 PC의 실제 설치·업데이트·제거는 아직 검증하지 않았습니다.
