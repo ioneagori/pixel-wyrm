@@ -1,2 +1,48 @@
-# pixel-wyrm
-PIXEL WYRM — a free Windows pixel dragon desktop rescue arcade. Official installer downloads and usage guide.
+# PIXEL WYRM
+
+**누구나 무료로 사용하는 Windows 픽셀 게임 · Free Windows desktop rescue arcade**
+
+용이 덮은 화면을 검·총·폭탄으로 복구하는 게임입니다.
+
+## Download / 다운로드
+
+**[Windows 설치 파일 v0.7.1 다운로드](https://github.com/ioneagori/pixel-wyrm/releases/download/v0.7.1/PixelWyrm-Setup-v0.7.1.exe)**
+
+[전체 배포본](https://github.com/ioneagori/pixel-wyrm/releases) · [사용 안내](GUIDE.ko.md) · [무료 사용 조건](LICENSE.txt) · [개인정보 안내](PRIVACY.md)
+
+개인·교육·업무 목적 모두 무료입니다. 결제·회원가입·구독·광고·인증키가 없습니다.
+
+## 설치
+
+Windows 10/11 PC에서 설치 파일을 실행하고 **INSTALL >**를 누르세요. 기존 버전이 있으면 게임을 종료하고 **UPDATE >**를 누릅니다. 설치 후 **PLAY >** 또는 바로가기로 실행합니다.
+
+.NET Framework를 사용하는 Windows용 프로그램입니다. 이 배포에는 macOS·Linux·모바일 버전이 없습니다. 설치 파일에는 디지털 서명이 없어 Windows에서 게시자 경고가 표시될 수 있습니다. 보안 기능을 끄지 마세요. 차단된다면 취소하고 Issues에 오류 메시지를 알려주세요.
+
+## 조작
+
+| 키 | 기능 |
+|---|---|
+| 1 + 드래그 | 검으로 화면 지우기 |
+| 2 + 왼쪽 버튼 유지 | 마우스로 조준하며 6초간 연속 사격 |
+| 3 + 클릭 | 폭탄으로 넓은 영역 복구 |
+| Space | 일시정지 / 계속 |
+| M | 소리 켜기 / 끄기 |
+| Esc | 종료 |
+
+기본 검으로 새 영역을 지운 시간이 총 3초, 폭탄 7초 누적되면 해당 무기를 사용할 수 있습니다. 무기 아이콘에 색이 차오르면 **READY**가 표시됩니다.
+
+![게임 미리보기](preview.png)
+
+## 특징
+
+RGB 테마와 7단계 색조 변화, 난이도 3단계, 속도와 방향을 바꾸며 자유 비행하는 용, 무작위 불 공격과 작은 잔불, 직접 합성한 신디사이저 BGM·효과음이 들어 있습니다.
+
+게임은 선택한 모니터의 화면을 메모리에만 캡처하며 저장하거나 전송하지 않습니다. 게임 자체에 네트워크 통신·분석 기능이 없습니다.
+
+## 공유와 문의
+
+공식 배포 파일은 [무료 사용 조건](LICENSE.txt)과 함께 변경 없이 무료로 공유할 수 있습니다. 이 저장소는 설치 파일과 설명을 배포하며 게임 소스는 공개하지 않습니다.
+
+버그는 [Issues](https://github.com/ioneagori/pixel-wyrm/issues)에 Windows 버전과 오류 메시지를 남겨주세요. 개인 정보가 보이는 바탕화면 캡처는 첨부하지 마세요.
+
+v0.7.1의 게임 기능은 183개 자동 검사를 통과했고 설치 파일의 내장 게임을 SHA-256으로 대조했습니다. 다른 사용자 PC의 실제 설치·업데이트·제거는 아직 검증하지 않았습니다.
